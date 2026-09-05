@@ -1,3 +1,4 @@
+#Puedes colocar informacion  de lo que es este codigo antes de que procedan con la instruccion
 attemps = 0
 saldo = 2000 
 while attemps < 3:  
@@ -13,6 +14,7 @@ while attemps < 3:
             print("4. Transferir dinero")
             print("5. Salir")
             opcion = input("Elige una opción: ")
+            #Establezca un limite del dinero que tengas y de cuanto puedes retirar
             if opcion == "1":
                 deposito = float(input("¿Cuánto deseas depositar?: "))
                 saldo += deposito
@@ -34,6 +36,7 @@ while attemps < 3:
                     print(f"Transferencia exitosa de ${transferencia:.2f} a la cuenta {cuenta}")
                 else:
                     print("Fondos insuficientes.")
+            #
             elif opcion == "5":
                 print("Sesión cerrada. ¡Gracias por usar nuestro banco!")
                 break
